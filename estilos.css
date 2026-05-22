@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad Guiada CSS3</title>
+
+    <!-- CONEXIÓN CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <h1>Actividad Guiada - CSS3</h1>
+
+    <!-- FLEXBOX -->
+
+    <h2>Flexbox</h2>
+
+    <div class="contenedor">
+        <div class="caja">Caja 1</div>
+        <div class="caja">Caja 2</div>
+        <div class="caja">Caja 3</div>
+    </div>
+
+    <!-- GRID -->
+
+    <h2>CSS Grid</h2>
+
+    <div class="grid">
+        <div class="item">Elemento 1</div>
+        <div class="item">Elemento 2</div>
+        <div class="item">Elemento 3</div>
+        <div class="item">Elemento 4</div>
+        <div class="item">Elemento 5</div>
+        <div class="item">Elemento 6</div>
+    </div>
+
+</body>
+</html>

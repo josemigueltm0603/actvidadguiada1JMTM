@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actividad Guiada CSS3</title>
+
+<style>
+
+/* ---------------------------
+   ESTILOS GENERALES
+--------------------------- */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    color: #333;
+}
+
+/* ---------------------------
+   PASO 2 - FLEXBOX
+--------------------------- */
+
+.contenedor{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px;
+}
+
+.caja{
+    background-color: lightgray;
+    padding: 20px;
+    width: 150px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+/* Hover */
+
+.caja:hover{
+    background-color: lightblue;
+    transform: scale(1.05);
+}
+
+/* ---------------------------
+   PASO 3 - GRID
+--------------------------- */
+
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.item{
+    background-color: orange;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* ---------------------------
+   PASO 4 - RESPONSIVE
+--------------------------- */
+
+@media (max-width: 600px){
+
+    .contenedor{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Actividad Guiada - CSS3</h1>
+
+<!-- FLEXBOX -->
+
+<h2>Flexbox</h2>
+
+<div class="contenedor">
+    <div class="caja">Caja 1</div>
+    <div class="caja">Caja 2</div>
+    <div class="caja">Caja 3</div>
+</div>
+
+<!-- GRID -->
+
+<h2>CSS Grid</h2>
+
+<div class="grid">
+    <div class="item">Elemento 1</div>
+    <div class="item">Elemento 2</div>
+    <div class="item">Elemento 3</div>
+    <div class="item">Elemento 4</div>
+    <div class="item">Elemento 5</div>
+    <div class="item">Elemento 6</div>
+</div>
+
+</body>
+</html>
